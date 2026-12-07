@@ -47,7 +47,7 @@ toml = "0.8"
 clap = { version = "4", features = ["derive"] }
 
 # HTML templating
-askama = "0.15"
+askama = "0.16"
 
 # Graphics
 image = "0.25"
