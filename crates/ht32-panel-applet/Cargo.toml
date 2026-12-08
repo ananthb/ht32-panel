@@ -13,7 +13,7 @@ name = "ht32-panel-applet"
 path = "src/main.rs"
 
 [dependencies]
-ksni = "0.2"
+ksni = "0.3"
 tokio = { workspace = true }
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
