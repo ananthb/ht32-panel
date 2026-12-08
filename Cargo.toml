@@ -29,7 +29,7 @@ tokio-serial = "5"
 zbus = { version = "5", default-features = false, features = ["tokio"] }
 
 # System tray
-ksni = "0.2"
+ksni = "0.3"
 
 # Async runtime
 tokio = { version = "1", features = ["full"] }
